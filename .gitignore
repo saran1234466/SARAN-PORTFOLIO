@@ -1,0 +1,13 @@
+frontend/node_modules/
+frontend/dist/
+backend/target/
+.env
+.env.*
+!.env.example
+**/application-local.properties
+*.log
+*.pem
+*.key
+*.p12
+.vscode/
+.idea/
